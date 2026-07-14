@@ -1,0 +1,12 @@
+# Skript / Unterlagen (nicht ins Repo)
+*.pdf
+
+# Kompilate
+*.o
+*.out
+a.out
+gc
+build/
+
+# macOS
+.DS_Store
