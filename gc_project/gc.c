@@ -3,7 +3,7 @@
 
 // Linked list of all objects
 static Object* all_objects = NULL;
-static size_t object_count = 0;
+size_t object_count = 0;
 static size_t root_count = 0;
 // For debugging, every Object has an id
 static uint32_t id_count = 0;
@@ -59,7 +59,7 @@ bool gc_pop_root(void) {
     if (root_count == 0) {
         return false;
     }
-    Object* obj = root_stack[--root_count];
+    root_stack[--root_count];
 }
 
 
@@ -102,9 +102,11 @@ static void sweep(void) {
         }
         Object* next = curr->next;
         free(curr);
+        object_count--;
         if (prev) {
             prev->next = next;
         }
         curr = next;
     }
 }
+

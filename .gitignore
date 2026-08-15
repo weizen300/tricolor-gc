@@ -1,13 +1,14 @@
-# Skript / Unterlagen (nicht ins Repo)
-*.pdf
-
 # Kompilate
 *.o
 *.out
 a.out
 gc
 build/
+*.dSYM/
 
 # macOS
 .DS_Store
 /.idea/
+
+# Claude project instructions (not for the repo)
+CLAUDE.md
